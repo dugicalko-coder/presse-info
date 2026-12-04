@@ -1,0 +1,32 @@
+-- Redaktionsbeiträge (generiert aus content-JSON)
+INSERT INTO articles (slug,title,teaser,body,category,topic,region,kind,author,image,source_name,source_url,status,published_at,updated_at,meta_title,meta_description,focus_keyword,keywords,image_alt,image_prompt,faq,service) VALUES ('einbruch-wien-ottakring-drei-verdaechtige-in-wohnung-festgenommen','Einbruch in Wien-Ottakring: Drei Verdächtige gefasst','Auf frischer Tat: In Wien-Ottakring hat die Polizei drei mutmaßliche Einbrecher noch in der Wohnung festgenommen. Einer wollte sich unter einem Wäscheberg verstecken.','Ein **Einbruch in Wien-Ottakring** hat am Mittwochnachmittag mit drei Festnahmen geendet: Polizistinnen und Polizisten trafen die mutmaßlichen Täter noch in der Wohnung an. Das teilte die Landespolizeidirektion Wien am Donnerstag mit. Die drei Männer im Alter von 34, 35 und 53 Jahren befinden sich in Polizeigewahrsam, für sie gilt die Unschuldsvermutung.
+
+## Einbruch in Wien-Ottakring: Was am Mittwoch passiert ist
+
+Laut Polizei ging am 2. Dezember gegen 13.55 Uhr eine Meldung über einen gerade laufenden Wohnungseinbruch im 16. Bezirk ein. Eine genaue Adresse nannte die Exekutive nicht. Beamte des Stadtpolizeikommandos Ottakring fuhren daraufhin zu dem Wohnhaus und betraten die betroffene Wohnung.
+
+Dort stießen sie auf drei Männer, die sie vorläufig festnahmen. Einer der Verdächtigen soll noch versucht haben, sich unter einem Wäscheberg zu verstecken – vergeblich. Bei der anschließenden Durchsuchung fanden die Einsatzkräfte bei den Männern mehrere Schraubendreher sowie eine geringe Menge Suchtgift. Die Gegenstände wurden sichergestellt.
+
+## Landeskriminalamt ermittelt weiter
+
+Die weiteren Erhebungen hat das Landeskriminalamt Wien, Außenstelle West, übernommen. Geprüft wird unter anderem, wie die Verdächtigen in die Wohnung gelangt sind und ob sie für weitere Einbrüche in Frage kommen. Angaben zu möglicher Beute oder zum entstandenen Schaden machte die Polizei bislang nicht.
+
+Der Fall zeigt, wie viel ein rascher Notruf bewirken kann: Weil die Meldung einging, während die Tat noch lief, konnte die Polizei die Verdächtigen am Tatort antreffen. Ähnlich schnell reagierten die Einsatzkräfte zuletzt auch bei einem [Einbruch auf einer Baustelle in Wien-Donaustadt](/artikel/einbruch-baustelle-wien-donaustadt-kabeltrommeln-festnahme), wo ebenfalls eine Festnahme gelang.
+
+## Wohnungseinbruch: Worauf Wienerinnen und Wiener jetzt achten sollten
+
+In der dunklen Jahreszeit rät die Kriminalprävention der Polizei regelmäßig zu erhöhter Aufmerksamkeit. Einbrecher nutzen gerne Zeiten, in denen Wohnungen leer stehen – etwa tagsüber während der Arbeitszeit oder am frühen Abend, wenn es bereits dunkel ist. Einige einfache Grundregeln helfen, das Risiko zu verringern:
+
+- Wohnungstür immer absperren, auch bei kurzer Abwesenheit – nur ins Schloss gezogen ist eine Tür rasch geöffnet.
+- Fenster und Balkontüren schließen, gekippte Fenster gelten als offen.
+- Keine Hinweise auf längere Abwesenheit geben, etwa durch volle Postkästen oder Urlaubsfotos in sozialen Netzwerken.
+- Sicherheitstüren, Zusatzschlösser und Querriegel erschweren das Aufbrechen deutlich.
+- Auf Nachbarn achten und ungewöhnliche Geräusche oder fremde Personen im Stiegenhaus ernst nehmen.
+
+Die kriminalpolizeilichen Beratungsstellen der Polizei bieten kostenlose Beratung zur Sicherung von Wohnung und Haus an. Mehr zu typischen Maschen gegen ältere Menschen lesen Sie in unserem Ratgeber [falsche Polizisten erkennen](/artikel/falsche-polizisten-betrug-erkennen).
+
+## Verdacht auf Einbruch: Sofort 133 wählen
+
+Wer verdächtige Beobachtungen macht – etwa Geräusche aus einer Nachbarwohnung, von der man weiß, dass niemand zu Hause ist, oder Personen, die sich an Türen zu schaffen machen –, sollte nicht selbst eingreifen, sondern umgehend den Polizeinotruf 133 oder den Euro-Notruf 112 wählen. Wichtig sind möglichst genaue Angaben zu Ort, Anzahl der Personen und Fluchtrichtung. Wie der Fall in Ottakring zeigt, kann ein solcher Anruf entscheidend dafür sein, dass Verdächtige noch vor Ort angetroffen werden.
+
+Die Ermittlungen in Wien-Ottakring dauern an. Ob die drei Männer in Untersuchungshaft kommen, entscheidet die Justiz.','chronik','Wien','wien','news','Presseinfo Redaktion','/assets/img/artikel/einbruch-wien-ottakring-drei-verdaechtige-in-wohnung-festgenommen.webp','Landespolizeidirektion Wien','https://www.polizei.gv.at/wien/presse/aussendungen/presse83ad.html?prid=52694d3835794e65574a6f3d&pro=0','published','2026-12-04T11:50:00.000Z','2026-12-04T11:50:00.000Z','Einbruch in Wien-Ottakring: 3 Festnahmen','Einbruch in Wien-Ottakring: Polizei fasst drei Verdächtige noch in der Wohnung – einer versteckte sich unter Wäsche. Alle Details und Tipps zum Schutz.','Einbruch Wien-Ottakring','["Einbruch Wien-Ottakring","Einbruch Wien","Wohnungseinbruch Wien","Ottakring Polizei","Festnahme Ottakring","Einbrecher auf frischer Tat ertappt","Wohnungseinbruch verhindern Tipps","Polizei Wien Einbruch Dezember 2026"]','Einbruch in Wien-Ottakring: Stiegenhaus eines Altbaus mit Polizei vor einer Wohnungstür','Stairwell of an old Viennese Gruenderzeit apartment building in Ottakring, apartment door ajar with pry marks, police officers seen from behind, no text, no logos, no readable signs','[{"q":"Was ist beim Einbruch in Wien-Ottakring passiert?","a":"Am 2. Dezember 2026 gegen 13.55 Uhr nahm die Polizei in einer Wohnung im 16. Bezirk drei Männer fest, die dort mutmaßlich gerade einbrachen."},{"q":"Wer ermittelt in dem Fall?","a":"Das Landeskriminalamt Wien, Außenstelle West, führt die weiteren Ermittlungen."},{"q":"Was tun bei Verdacht auf einen Einbruch?","a":"Nicht selbst eingreifen, sondern sofort den Polizeinotruf 133 oder 112 wählen und möglichst genaue Angaben machen."}]',0) ON CONFLICT(slug) DO UPDATE SET title=excluded.title, teaser=excluded.teaser, body=excluded.body, category=excluded.category, topic=excluded.topic, region=excluded.region, kind=excluded.kind, author=excluded.author, source_name=excluded.source_name, source_url=excluded.source_url, status=excluded.status, published_at=excluded.published_at, updated_at=excluded.updated_at, meta_title=excluded.meta_title, meta_description=excluded.meta_description, focus_keyword=excluded.focus_keyword, keywords=excluded.keywords, image_alt=excluded.image_alt, image_prompt=excluded.image_prompt, faq=excluded.faq, service=excluded.service, image=COALESCE(excluded.image, articles.image);
