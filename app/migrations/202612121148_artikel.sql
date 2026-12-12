@@ -1,0 +1,33 @@
+-- Redaktionsbeiträge (generiert aus content-JSON)
+INSERT INTO articles (slug,title,teaser,body,category,topic,region,kind,author,image,source_name,source_url,status,published_at,updated_at,meta_title,meta_description,focus_keyword,keywords,image_alt,image_prompt,faq,service) VALUES ('fahrplanwechsel-steiermark-13-dezember-2026-oebb-koralmbahn-graz','Fahrplanwechsel Steiermark: Was sich ab 13. Dezember ändert','Morgen tritt der ÖBB-Fahrplan 2027 in Kraft. Die Steiermark bekommt mehr Koralmbahn-Züge, einen Frühzug nach Klagenfurt, neue Halte und ab Juli mehr Intercitys nach Linz.','Der **Fahrplanwechsel Steiermark** steht unmittelbar bevor: Mit Sonntag, 13. Dezember 2026, gilt europaweit der neue Bahnfahrplan, und die ÖBB bauen dabei vor allem das Angebot rund um Graz aus. Im Mittelpunkt stehen zusätzliche Interregio-Züge über die Koralmbahn, eine sehr frühe Verbindung nach Kärnten sowie mehrere Verbesserungen für Pendlerinnen und Pendler in der Obersteiermark und im Süden des Landes.
+
+## Fahrplanwechsel Steiermark: mehr Züge über die Koralmbahn
+
+Die erst vor einem Jahr eröffnete Koralmbahn bleibt das Herzstück des steirischen Angebots. Zwischen Graz und Villach kommen weitere Interregio-Verbindungen dazu, laut ÖBB vor allem in den frühen Morgen- und späten Abendstunden. Damit wird die Südachse, die zuletzt bereits deutlich verdichtet wurde, nochmals gestärkt.
+
+Neu ist außerdem ein Frühzug für alle, die zeitig in Kärnten sein müssen: An Werktagen fährt um 4.48 Uhr ein Zug von Graz ab, der um 5.47 Uhr in Klagenfurt ankommt. Dort bestehen Anschlüsse in Richtung Villach und Salzburg. Für Berufstätige, Studierende und Reisende mit frühen Terminen verkürzt sich damit der Start in den Tag spürbar.
+
+## Bessere Verbindungen für Pendler in der Obersteiermark
+
+Auf der Strecke Graz–Leoben reagieren die ÖBB nach eigenen Angaben auf häufige Wünsche aus der Bevölkerung und verbessern die Pendlerverbindung. Zusätzlich gibt es zwischen St. Michael und Bruck an der Mur weitere Züge außerhalb der Hauptverkehrszeiten, jeweils mit Anschluss nach Graz.
+
+Auch kleinere Orte profitieren: Zwei Regionalzüge halten künftig zusätzlich in Fentsch-St. Lorenzen und in Kraubath. Das erleichtert vor allem Fahrgästen aus dem Murtal den Umstieg auf die Bahn.
+
+## Richtung Slowenien und Flughafen Graz
+
+Im Süden der Steiermark wird das Angebot in Richtung Maribor erweitert. Neue Früh- und Spätverbindungen ergänzen den Fahrplan, eine zusätzliche Verbindung fährt nicht nur bis Leibnitz, sondern weiter bis Spielfeld-Straß. Die Interregio-Züge zwischen Graz und Maribor sollen künftig zudem am Flughafen Graz halten. Wie häufig das ab dem Fahrplanwechsel tatsächlich der Fall ist, sollten Reisende vor der Fahrt in der Fahrplanauskunft prüfen, denn die ÖBB weisen darauf hin, dass sich einzelne Verbindungen noch ändern können.
+
+## Ab Juli 2027: elf Direktzüge zwischen Graz und Linz
+
+Eine der größeren Neuerungen startet erst im Sommer: Ab Juli 2027 verkehren zwischen Graz und Linz drei zusätzliche Intercity-Züge pro Tag und Richtung. Zusammen mit den bestehenden Interregio-Verbindungen ergibt das dann elf direkte Züge täglich in jede Richtung. Davon profitieren auch Orte entlang der Pyhrnstrecke.
+
+Österreichweit bringt der neue Fahrplan unter anderem Verbesserungen in der Ostregion und neue internationale Verbindungen. Einen Überblick über die bundesweiten Änderungen bietet unser Beitrag zu den [Neuerungen im ÖBB-Fahrplan 2027](/artikel/oebb-fahrplan-2027-neuerungen), die Details für Wien, Niederösterreich und das Burgenland finden sich im Artikel zum [Fahrplanwechsel in der Ostregion](/artikel/fahrplanwechsel-2027-wien-ostregion-rex7-rex8-bratislava).
+
+## Was Fahrgäste jetzt beachten sollten
+
+- Verbindungen ab Sonntag in der ÖBB-App oder auf oebb.at neu abfragen, da sich Abfahrtszeiten verschieben können.
+- Gespeicherte Favoriten und Pendlerverbindungen in Apps aktualisieren.
+- Bei Fahrten über die Tauernstrecke Richtung Salzburg auf angekündigte Sperren und Schienenersatzverkehr achten.
+- Für die neuen Intercity-Züge nach Linz gilt: Start erst im Juli 2027.
+
+Die ÖBB investieren laut eigenen Angaben bis 2030 rund 6,1 Milliarden Euro in 330 neue Züge. Allein 2027 sollen 57 neue Fahrzeuge in Betrieb gehen, darunter Doppelstock-Cityjets und Railjets der neuen Generation.','chronik','Verkehr','steiermark','news','Presseinfo Redaktion','/assets/img/artikel/fahrplanwechsel-steiermark-13-dezember-2026-oebb-koralmbahn-graz.webp','ÖBB – Fahrplan 2027','https://www.oebb.at/de/neuigkeiten/fahrplan-2027','published','2026-12-12T11:55:00.000Z','2026-12-12T11:55:00.000Z','Fahrplanwechsel Steiermark: Das ist neu','Fahrplanwechsel Steiermark: Ab 13. Dezember gibt es mehr Züge Graz–Villach, eine Frühverbindung nach Klagenfurt und neue Halte. Alle Neuerungen.','Fahrplanwechsel Steiermark','["Fahrplanwechsel Steiermark","ÖBB Fahrplan 2027","Fahrplanwechsel 13. Dezember 2026","Koralmbahn Graz Villach","Zug Graz Linz Intercity","Flughafen Graz Zug","Zug Graz Leoben Pendler","Graz Klagenfurt Frühzug 4:48"]','Fahrplanwechsel Steiermark: Regionalzug fährt an einem Wintermorgen in einen Bahnhof bei Graz ein','Red regional passenger train arriving at a modern Austrian railway platform near Graz on a cold clear December morning at dawn, hills of Styria in the background, light frost on the tracks, commuters in winter coats seen from behind at a distance','[{"q":"Wann ist der Fahrplanwechsel 2026 in der Steiermark?","a":"Der neue ÖBB-Fahrplan gilt ab Sonntag, 13. Dezember 2026, europaweit und damit auch in der Steiermark."},{"q":"Was ist neu auf der Koralmbahn?","a":"Zwischen Graz und Villach fahren zusätzliche Interregio-Züge, vor allem am Tagesrand. Werktags gibt es zudem einen Frühzug um 4.48 Uhr ab Graz mit Ankunft in Klagenfurt um 5.47 Uhr."},{"q":"Ab wann gibt es mehr Züge zwischen Graz und Linz?","a":"Ab Juli 2027 kommen drei Intercity-Züge pro Tag und Richtung dazu. Insgesamt sind es dann elf Direktverbindungen täglich je Richtung."}]',0) ON CONFLICT(slug) DO UPDATE SET title=excluded.title, teaser=excluded.teaser, body=excluded.body, category=excluded.category, topic=excluded.topic, region=excluded.region, kind=excluded.kind, author=excluded.author, source_name=excluded.source_name, source_url=excluded.source_url, status=excluded.status, published_at=excluded.published_at, updated_at=excluded.updated_at, meta_title=excluded.meta_title, meta_description=excluded.meta_description, focus_keyword=excluded.focus_keyword, keywords=excluded.keywords, image_alt=excluded.image_alt, image_prompt=excluded.image_prompt, faq=excluded.faq, service=excluded.service, image=COALESCE(excluded.image, articles.image);
