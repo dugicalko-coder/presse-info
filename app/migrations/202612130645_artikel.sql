@@ -1,0 +1,34 @@
+-- Redaktionsbeiträge (generiert aus content-JSON)
+INSERT INTO articles (slug,title,teaser,body,category,topic,region,kind,author,image,source_name,source_url,status,published_at,updated_at,meta_title,meta_description,focus_keyword,keywords,image_alt,image_prompt,faq,service) VALUES ('weihnachtsgeschaeft-2026-3-adventsamstag-kundenfrequenz-plus-5-prozent','Weihnachtsgeschäft 2026: Fünf Prozent mehr Kunden im Handel','Der dritte Adventsamstag hat dem österreichischen Handel rund fünf Prozent mehr Kundschaft als im Vorjahr gebracht. Laut Handelsverband sind Gutscheine so gefragt wie nie.','Das **Weihnachtsgeschäft 2026** hat am dritten Adventsamstag spürbar an Fahrt gewonnen. Wie der Handelsverband am Samstagabend mitteilte, lag die Kundenfrequenz in Einkaufszentren und Einkaufsstraßen am dritten Adventwochenende im Schnitt um rund fünf Prozent über dem Niveau von 2025. Nach einem eher verhaltenen Start in den ersten beiden Adventwochen zeigt sich die Branche damit erleichtert.
+
+## Weihnachtsgeschäft 2026: Aufholjagd nach schwachem Start
+
+Der erste und der zweite Adventsamstag waren laut Handelsverband noch leicht hinter den Vorjahreswerten geblieben. Am 12. Dezember drehte sich das Bild: Besonders in den Shoppingcentern und in der Wiener Innenstadt herrschte großer Andrang. Grundlage der Einschätzung ist eine Blitzumfrage des Verbands unter seinen Mitgliedern. Angaben zur Zahl der Befragten oder zu einzelnen Bundesländern enthält die Aussendung nicht.
+
+Handelsverband-Geschäftsführer Rainer Will zeigte sich mit dem Wochenende zufrieden. Er räumte zugleich ein, dass es je nach Region und Branche Unterschiede gebe, der Großteil der Händlerinnen und Händler aber eine positive Bilanz ziehe. Wie die Umsätze im Detail ausgefallen sind, geht aus der Mitteilung nicht hervor; der Verband spricht allgemein von einer erfreulichen Umsatzentwicklung.
+
+## Gutscheine bleiben das Lieblingsgeschenk
+
+Am stärksten gefragt sind auch heuer Geschenkgutscheine. Nach Angaben des Handelsverbands wollen 45 Prozent der Österreicherinnen und Österreicher mindestens einen Gutschein verschenken – ein so hoher Anteil wie noch nie. Will rechnet damit, dass Gutscheine erneut das häufigste Geschenk unter dem Christbaum sein werden.
+
+Daneben nennt der Verband folgende Renner im laufenden Weihnachtsgeschäft:
+
+- Spielwaren, etwa Lego, Pokémon-Sammelkarten und Diddl-Mäuse
+- Sportartikel und Gadgets wie Pulsuhren
+- Parfums und Düfte
+
+Bereits Ende November hatte der Handel in Wien mit kräftigen Ausgaben gerechnet – mehr dazu im Beitrag über [die erwarteten Geschenkausgaben in Wien](/artikel/weihnachtsgeschaeft-wien-2026-460-millionen-euro-geschenke).
+
+## Ski-Openings beleben den Handel in den Regionen
+
+Einen zusätzlichen Schub brachten laut Handelsverband die Saisoneröffnungen in mehreren Wintersportorten. In Schladming, Kitzbühel und Nauders lockten Ski-Openings mit Konzerten zahlreiche Gäste an. Das habe die Kauflaune gehoben und auch dem stationären Handel vor Ort Kundschaft gebracht, so der Verband. In Schladming stand die Veranstaltung am 11. und 12. Dezember im Zielbereich der Planai auf dem Programm.
+
+## Wie es bis Weihnachten weitergeht
+
+Der nächste wichtige Einkaufstag ist der vierte Adventsamstag am 19. Dezember. Der Heilige Abend fällt heuer auf einen Donnerstag, damit bleiben dem Handel nach dem kommenden Wochenende noch einige reguläre Einkaufstage. Prognosen für den letzten Adventsamstag hat der Handelsverband noch nicht veröffentlicht.
+
+Parallel läuft im Hintergrund der Konflikt um die Gehälter der Handelsangestellten. Die Kollektivvertragsverhandlungen für die rund 420.000 Beschäftigten sind nach vier Runden ohne Einigung geblieben, die fünfte Runde ist für 15. Dezember angesetzt. Zuletzt hatte es in mehreren Bundesländern Warnstreiks gegeben – zum Hintergrund siehe [die Streikfreigabe im Handels-KV](/artikel/handels-kv-2027-streikfreigabe-oegb-warnstreiks-30-november).
+
+## Einordnung
+
+Die Zahlen des Handelsverbands beruhen auf einer Momentaufnahme. Ob das gesamte Weihnachtsgeschäft 2026 über oder unter dem Vorjahr landet, wird sich erst nach den Feiertagen zeigen, wenn auch die Umtausch- und Gutscheineinlösungen im Jänner berücksichtigt sind. Für viele Geschäfte ist der Dezember der umsatzstärkste Monat des Jahres, entsprechend genau werden die Frequenzwerte der Adventsamstage beobachtet.','wirtschaft','Unternehmen',NULL,'news','Presseinfo Redaktion','/assets/img/artikel/weihnachtsgeschaeft-2026-3-adventsamstag-kundenfrequenz-plus-5-prozent.webp','Handelsverband (APA-OTS)','https://www.ots.at/presseaussendung/OTS_20261212_OTS0023/3-adventsamstag-handel-freut-sich-ueber-umsatzentwicklung-weihnachtsgeschaeft-laeuft-weiterhin-dynamisch','published','2026-12-13T06:55:00.000Z','2026-12-13T06:55:00.000Z','Weihnachtsgeschäft 2026: 3. Adventsamstag','Weihnachtsgeschäft 2026: Am 3. Adventsamstag kamen rund 5 % mehr Kunden als im Vorjahr. Gutscheine boomen. Alle Zahlen und Trends des Handelsverbands.','Weihnachtsgeschäft 2026','["Weihnachtsgeschäft 2026","3. Adventsamstag","Handelsverband","Kundenfrequenz Handel","Gutscheine Weihnachten","Weihnachtseinkauf Österreich","Adventsamstag Umsatz Handel","Ski-Opening Handel","Weihnachtsgeschenke 2026 Trends"]','Weihnachtsgeschäft 2026: Einkaufsstraße im Advent mit Kundinnen und Kunden und Geschenktaschen','Busy Austrian pedestrian shopping street at dusk during Advent, warm string lights above, shoppers seen from behind and blurred in motion carrying paper gift bags, wrapped presents in a shop window, light snow on the cobblestones, Vienna old town atmosphere, no text, no logos, no readable signs','[{"q":"Wie lief der 3. Adventsamstag 2026 im Handel?","a":"Laut Handelsverband lag die Kundenfrequenz in Einkaufszentren und Einkaufsstraßen im Schnitt rund fünf Prozent über dem Vorjahr."},{"q":"Was wird zu Weihnachten 2026 am häufigsten verschenkt?","a":"Gutscheine: 45 Prozent der Österreicherinnen und Österreicher wollen laut Handelsverband mindestens einen verschenken. Gefragt sind auch Spielwaren, Sportartikel und Parfums."},{"q":"Wann ist der 4. Adventsamstag 2026?","a":"Der vierte Adventsamstag fällt auf den 19. Dezember 2026."}]',0) ON CONFLICT(slug) DO UPDATE SET title=excluded.title, teaser=excluded.teaser, body=excluded.body, category=excluded.category, topic=excluded.topic, region=excluded.region, kind=excluded.kind, author=excluded.author, source_name=excluded.source_name, source_url=excluded.source_url, status=excluded.status, published_at=excluded.published_at, updated_at=excluded.updated_at, meta_title=excluded.meta_title, meta_description=excluded.meta_description, focus_keyword=excluded.focus_keyword, keywords=excluded.keywords, image_alt=excluded.image_alt, image_prompt=excluded.image_prompt, faq=excluded.faq, service=excluded.service, image=COALESCE(excluded.image, articles.image);
