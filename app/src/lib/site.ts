@@ -121,7 +121,7 @@ export const shareImageFor = (a: { image: string | null }) => a.image ?? OG_IMAG
 export type Partner = { name: string; url: string; pitch: string; service: string };
 const P = {
   solar: { name: "Solar Wien", url: "https://www.solarwien.at", service: "Photovoltaik", pitch: "Planung und Montage von PV-Anlagen und Stromspeichern in Wien und Umgebung, inklusive Förderberatung." },
-  heiz: { name: "Heizexperten", url: "https://heizexperten.at", service: "Wärmepumpe", pitch: "Wärmepumpen mit natürlichem Kältemittel R290 für Wien, Niederösterreich und das Burgenland, vom Heizungstausch bis zur Inbetriebnahme." },
+  heiz: { name: "Heizexperten", url: "https://heizexperten.at", service: "Wärmepumpe", pitch: "Ein Unternehmen der SolarWien-Gruppe: Lambda- und Premium-Wärmepumpen mit natürlichem Kältemittel R290 für Wien, Niederösterreich und das Burgenland. Technische Prüfung, Fixpreis, Fördercheck und Montage aus einer Hand." },
   haus: { name: "HausBauWien", url: "https://hausbauwien.at", service: "Hausbau", pitch: "Hausbau und Baumeisterarbeiten in Wien und Umgebung, von der Planung bis zur Schlüsselübergabe." },
   kran: { name: "KranWien", url: "https://kranwien.at", service: "Kranvermietung", pitch: "Turmdrehkrane für Baustellen in Wien und Umgebung, mit Planung, Transport und Montage." },
   abbruch: { name: "Abbruchabriss", url: "https://www.abbruchabriss.at", service: "Abbruch", pitch: "Abbruch, Abriss und Entkernung mit fachgerechter Entsorgung." },
