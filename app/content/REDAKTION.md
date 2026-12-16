@@ -32,3 +32,6 @@ region: wien, niederoesterreich, burgenland, oberoesterreich, steiermark, kaernt
    public/assets/img/artikel/<slug>.webp (1600 px breit, Qualität 78) und <slug>-sm.webp (640 px, Qualität 72) speichern (ImageMagick convert). Ohne Guthaben ohne Bild veröffentlichen (die Seite zeigt dann eine Titelkarte, nie ein doppeltes Foto).
 3. node content/new-article.mjs /tmp/beitrag.json  (legt migrations/<zeit>_artikel.sql an; Bild wird automatisch verknüpft, wenn die Datei existiert)
 4. git add -A && git commit -m "Artikel: <slug>"; dann pushen und deployen.
+
+## Adressform
+Beiträge liegen unter https://www.presseinfo.at/artikel/<slug> (kanonisch, so auch in Sitemap, RSS und internen Links). Die Kurzadresse https://www.presseinfo.at/<slug> leitet per 301 dorthin um.
