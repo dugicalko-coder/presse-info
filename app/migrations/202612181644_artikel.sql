@@ -1,0 +1,36 @@
+-- Redaktionsbeiträge (generiert aus content-JSON)
+INSERT INTO articles (slug,title,teaser,body,category,topic,region,kind,author,image,source_name,source_url,status,published_at,updated_at,meta_title,meta_description,focus_keyword,keywords,image_alt,image_prompt,faq,service) VALUES ('gebaeudesanierung-ethouse-award-2027-nominierte-projekte','Gebäudesanierung: Acht Projekte für ETHOUSE Award 2027','Vier Wiener Wohnhäuser, zwei Schulen, ein Bauernhaus und eine Kammer: Acht Sanierungen sind für den ETHOUSE Award 2027 nominiert. Ihr Energiekennwert sank um bis zu 82 Prozent.','Eine gute **Gebäudesanierung** kann den Energiekennwert eines alten Hauses um bis zu 82 Prozent drücken. Das zeigen die acht Projekte, die für den ETHOUSE Award 2027 nominiert sind. Die ARGE Qualitätsgruppe Wärmedämmsysteme hat die Auswahl am 18. Dezember bekanntgegeben. Vier der Gebäude stehen in Wien, je eines in Niederösterreich, Salzburg, der Steiermark und Tirol.
+
+Der Preis für energieeffizientes Sanieren wird zum 13. Mal vergeben. Die Jury unter dem Vorsitz des Architekturjournalisten Wojciech Czaja tagte am 19. November. Wer gewinnt, wird erst bei der Verleihung im März 2027 in Wien verraten. Hinter der Auszeichnung steht ein Zusammenschluss von Herstellern von Wärmedämm-Verbundsystemen, also von Anbietern der Fassadendämmung selbst.
+
+## Gebäudesanierung in Wien: Vier Wohnhäuser im Rennen
+
+Alle vier Nominierungen im Wohnbau kommen aus der Bundeshauptstadt. Die Energiekennwerte hat das Fachmedium Handwerk und Bau veröffentlicht, angegeben in Kilowattstunden pro Quadratmeter und Jahr:
+
+- **Fröbelgasse 6, Ottakring:** Haus aus dem Jahr 1900, um zwei Geschoße aufgestockt. Der Wert sank von rund 197 auf 35,4 im Altbau, das entspricht 82 Prozent.
+- **Degengasse 3, Ottakring:** Ein früheres Umspannwerksgebäude von 1927 wurde zum Wohnhaus. Der Kennwert fiel von rund 137 auf 30,2.
+- **Fernkorngasse 41, Favoriten:** Haus von 1914 mit Erdwärmepumpe und sechs Bohrungen, dazu Versuche mit Lehm, Schafwolle und Stroh als Baustoffen. Der Wert ging von 140,5 auf 29,8 zurück.
+- **Angeligasse 78–80, Favoriten:** Gemeindebau von 1930 unter Denkmalschutz, Bauherrin ist Wiener Wohnen. Hier sank der Kennwert von 101,9 auf 37,4, also um gut 63 Prozent.
+
+Gerade das letzte Beispiel ist für viele Eigentümer interessant: Es zeigt, dass sich auch ein geschütztes Haus deutlich verbessern lässt, wenn die Fassade denkmalgerecht ausgeführt wird. Wie die Stadt mit vernachlässigten Altbauten umgeht, lesen Sie im Beitrag über [Spekulationshäuser in Wien](/artikel/spekulationshaeuser-wien-bilanz-zwangsverwaltung-bauwerksbuch-2026).
+
+## Schulen, Bauernhaus und Kammer in den Ländern
+
+In der Kategorie Nutzbauten sind zwei Volksschulen dabei. In Mellach in der Steiermark wurde ein Schulhaus von 1982 modernisiert und um eine Bibliothek ergänzt, der Energiekennwert sank von 122,8 auf 32,2. In Adnet in Salzburg gewann die Gemeinde durch ein zusätzliches Geschoß aus Holz mehr Platz, ohne weiteren Boden zu verbauen. Der Heizwärmebedarf ging dort von 76 auf 15,3 zurück.
+
+In Rum in Tirol wurde das leer stehende Leitlhaus, ein Bauernhaus aus dem Jahr 1920, zum Treffpunkt für die Gemeinde. Eine Luftwärmepumpe und eine Photovoltaikanlage mit 47 Kilowatt Spitzenleistung versorgen das Gebäude. Vierter Kandidat ist die Landwirtschaftskammer Niederösterreich in St. Pölten mit einem Zubau aus Holz und einer Photovoltaikanlage mit 328 Kilowatt. Für dieses Projekt liegt kein Vergleichswert vor der Sanierung vor.
+
+## Was Hausbesitzer daraus mitnehmen können
+
+Die nominierten Häuser sind sehr unterschiedlich, ein Muster wiederholt sich aber: Meist wurde nicht nur gedämmt, sondern auch die Wärmeversorgung oder die Nutzung neu gedacht. Wer ein eigenes Projekt plant, sollte folgende Punkte früh klären:
+
+1. Energieausweis und Bestandsaufnahme vor der ersten Bauentscheidung,
+2. Reihenfolge von Dämmung, Fenstern und Heizung,
+3. Vorgaben von Denkmalschutz und Bauordnung,
+4. Förderantrag rechtzeitig vor Baubeginn.
+
+## Förderung für die Sanierung startet am 4. Jänner
+
+Beim letzten Punkt drängt die Zeit: Anträge für den Sanierungsbonus des Bundes für Ein- und Zweifamilienhäuser sind ab 4. Jänner 2027 möglich, solange Budget vorhanden ist. Laut Infoblatt gibt es bis zu 4.000 Euro für einzelne Bauteile und bis zu 20.000 Euro für umfassende Sanierungen im klimaaktiv-Standard. Gedeckelt ist der Zuschuss mit 30 Prozent der förderfähigen Kosten. Das Gebäude muss mindestens 15 Jahre alt sein. Gefördert werden nur Leistungen, die nach der Antragstellung erbracht werden.
+
+Welche Maßnahmen im Detail vorgesehen sind, steht in unserem Überblick zum [Sanierungsbonus 2027](/artikel/sanierungsbonus-2027-fenster-daemmung-begruenung).','bauen-wohnen','Sanieren',NULL,'news','Presseinfo Redaktion','/assets/img/artikel/gebaeudesanierung-ethouse-award-2027-nominierte-projekte.webp','ARGE Qualitätsgruppe Wärmedämmsysteme / APA-OTS','https://www.ots.at/presseaussendung/OTS_20261218_OTS0007/leuchtkraft-gebaeudesanierung-8-projekte-fuer-den-ethouse-award-2027-nominiert','published','2026-12-18T16:44:31.000Z','2026-12-18T16:44:31.118Z','Gebäudesanierung: 8 Projekte für ETHOUSE Award','Gebäudesanierung mit bis zu 82 Prozent weniger Energiebedarf: Diese acht Projekte sind für den ETHOUSE Award 2027 nominiert. Jetzt alle Häuser ansehen.','Gebäudesanierung','["Gebäudesanierung","ETHOUSE Award 2027","thermische Sanierung","Gebäudesanierung Wien","Altbau sanieren Wien","Fassadendämmung Altbau","energieeffiziente Gebäudesanierung Österreich","Sanierung denkmalgeschütztes Haus","Sanierungsbonus 2027 Antrag"]','Gebäudesanierung an einem Wiener Altbau: Gerüst und Dämmplatten an der Fassade','Early 20th century Viennese apartment building during facade renovation in winter, scaffolding along half of the street front, empty scaffolding in front of thick mineral insulation boards, no people, the finished half in fresh pale ochre plaster with new windows, light snow on the pavement, low December sun, Vienna residential street','[{"q":"Was ist der ETHOUSE Award?","a":"Eine Auszeichnung der ARGE Qualitätsgruppe Wärmedämmsysteme für energieeffiziente Gebäudesanierungen in Österreich. Sie wurde heuer zum 13. Mal ausgeschrieben."},{"q":"Wann werden die Sieger 2027 bekanntgegeben?","a":"Die Preisverleihung findet im März 2027 in Wien statt. Nominiert sind acht Projekte in den Bereichen Wohnbau und Nutzbauten."},{"q":"Ab wann kann man den Sanierungsbonus 2027 beantragen?","a":"Für Ein- und Zweifamilienhäuser ab 4. Jänner 2027, solange Budget vorhanden ist. Der Antrag muss vor Beginn der Arbeiten gestellt werden."}]',1) ON CONFLICT(slug) DO UPDATE SET title=excluded.title, teaser=excluded.teaser, body=excluded.body, category=excluded.category, topic=excluded.topic, region=excluded.region, kind=excluded.kind, author=excluded.author, source_name=excluded.source_name, source_url=excluded.source_url, status=excluded.status, published_at=excluded.published_at, updated_at=excluded.updated_at, meta_title=excluded.meta_title, meta_description=excluded.meta_description, focus_keyword=excluded.focus_keyword, keywords=excluded.keywords, image_alt=excluded.image_alt, image_prompt=excluded.image_prompt, faq=excluded.faq, service=excluded.service, image=COALESCE(excluded.image, articles.image);
