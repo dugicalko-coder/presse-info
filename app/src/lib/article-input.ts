@@ -26,6 +26,7 @@ export const ArticleInput = z.object({
   keywords: z.array(z.string().trim().max(80)).max(15).optional(),
   faq: z.array(z.object({ q: z.string().trim().min(3).max(300), a: z.string().trim().min(3).max(1200) })).max(6).optional(),
   service: z.boolean().optional(),
+  author: z.union([z.string().trim().max(120), z.null()]).optional().transform((v) => (typeof v === "string" && v.length ? v : undefined)),
 });
 export type ArticleInputT = z.infer<typeof ArticleInput>;
 
