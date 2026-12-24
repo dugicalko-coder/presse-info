@@ -1,0 +1,34 @@
+-- Redaktionsbeiträge (generiert aus content-JSON)
+INSERT INTO articles (slug,title,teaser,body,category,topic,region,kind,author,image,source_name,source_url,status,published_at,updated_at,meta_title,meta_description,focus_keyword,keywords,image_alt,image_prompt,faq,service) VALUES ('wohnhochhaus-wien-kagran-wagramer-strasse-300-wohnungen','Wohnhochhaus in Wien-Kagran: 300 Wohnungen und 85-Meter-Turm','An der Wagramer Straße 65 in Kagran plant die Stadt Wien rund 300 Wohnungen, zwei Drittel davon gefördert, samt 85 Meter hohem Wohnturm. Der Bauträgerwettbewerb läuft.','Ein **Wohnhochhaus in Wien-Kagran** mit rund 85 Metern Höhe und etwa 300 neuen Wohnungen soll an der Wagramer Straße 65 im 22. Bezirk entstehen. Das hat die Stadt Wien kurz vor Weihnachten bekanntgegeben. Zwei Drittel der geplanten Wohnungen sollen gefördert und damit leistbar sein. Auf dem Areal steht derzeit noch die Schule für Baugewerbe, die in die Seestadt Aspern übersiedeln wird.
+
+## Wohnhochhaus in Wien-Kagran: Das ist geplant
+
+Das Grundstück ist rund 8.500 Quadratmeter groß und gehört der Stadt Wien. Statt neue Flächen am Stadtrand zu verbauen, setzt die Stadt hier auf Nachverdichtung an einem bereits gut erschlossenen Standort. Laut Stadt handelt es sich um eine urbane Lage mit sehr guter Öffi-Anbindung.
+
+Die wichtigsten Eckdaten im Überblick:
+
+- rund 300 Wohnungen, davon etwa zwei Drittel gefördert
+- ein Wohnturm mit rund 85 Metern Höhe
+- ein erhaltenswertes Bestandsgebäude soll in das neue Quartier eingebunden werden
+- ein Kindergarten ist fixer Teil der Aufgabenstellung
+- denkbar sind zudem Angebote für Pflege, Gesundheit, Bildung, Betreuung und soziale Einrichtungen
+
+Wie die Wohnungen im Detail aufgeteilt werden, welche Größen geplant sind und wann gebaut werden soll, geht aus der Mitteilung der Stadt noch nicht hervor. Auch einen Termin für den Umzug der Schule nennt die Stadt nicht.
+
+## Bauträgerwettbewerb seit 17. Dezember
+
+Wer das Projekt baut, ist noch offen. Am 17. Dezember 2026 hat ein zweistufiger Bauträgerwettbewerb begonnen. Abgewickelt wird er vom wohnfonds_wien im Auftrag der MA 69, die für das Immobilienmanagement der Stadt zuständig ist. Die Einreichungen werden laut wohnfonds_wien danach beurteilt, wie gut es gelingt, die unterschiedlichen Anforderungen an Wohnen, soziale Infrastruktur und Architektur zu einem stimmigen Ganzen zu verbinden.
+
+Bauträgerwettbewerbe sind in Wien das übliche Verfahren für geförderten Wohnbau auf städtischen Flächen. Ähnlich entstanden zuletzt auch andere Projekte in der Donaustadt, etwa der [neue Gemeindebau an der Donaustadtstraße mit 148 Wohnungen](/artikel/gemeindebau-neu-donaustadt-donaustadtstrasse-35a-148-wohnungen-fertig).
+
+## Baurecht statt Verkauf
+
+Die Stadt verkauft das Grundstück nicht, sondern vergibt es im Baurecht. Das siegreiche Projektteam darf das Areal also für einen vertraglich festgelegten Zeitraum bebauen und betreiben, der Boden selbst bleibt aber im Eigentum der Stadt. Die MA 69 begründet das damit, dass Grund und Boden in Wien knapp seien und die Stadt sich so langfristig ihr Eigentum sichere.
+
+Wohnbaustadträtin Elke Hanel-Torsch (SPÖ) betont, dass der soziale Wohnbau im Wiener Modell Vorrang habe. Das Projekt solle zeigen, dass hohe Dichte, gute Architektur und Klimaschutz zusammenpassen können. NEOS-Wohnbausprecherin Selma Arapovic verweist darauf, dass der Erfolg nicht nur an der Zahl der Wohnungen gemessen werden solle, sondern auch daran, welchen Mehrwert das Projekt für das umliegende Grätzl bringt.
+
+## Was das Projekt für Wohnungssuchende bedeutet
+
+Für Wohnungssuchende ist vor allem der hohe Anteil geförderter Wohnungen relevant, weil diese Mieten unter dem freien Markt liegen. Bis zum Einzug wird es allerdings noch dauern: Zuerst muss der Wettbewerb entschieden werden, danach folgen Planung, Genehmigungen und Bau. Konkrete Informationen zur Vergabe der Wohnungen gibt es daher noch nicht.
+
+Die Nachverdichtung in Kagran fällt in eine Phase, in der in Österreich insgesamt weniger neu gebaut wird und Mieten weiter steigen. Wie sich der Markt im kommenden Jahr entwickeln dürfte, zeigt unsere [Immobilienmarkt-Prognose für 2027](/artikel/immobilienmarkt-2027-oesterreich-prognose-mieten-kaufpreise).','bauen-wohnen','Bauen','wien','news','Presseinfo Redaktion','/assets/img/artikel/wohnhochhaus-wien-kagran-wagramer-strasse-300-wohnungen.webp','Stadt Wien / APA-OTS (Presseaussendung 22.12.2026)','https://ots.at/presseaussendung/OTS_20261222_OTS0026/hanel-torsch-mehr-sozialer-wohnbau-durch-nachverdichtung-rund-300-neue-leistbare-wohnungen-und-ein-wohnhochhaus-im-zentrum-kagrans','published','2026-12-24T06:50:00.000Z','2026-12-24T06:50:00.000Z','Wohnhochhaus Wien-Kagran: 300 Wohnungen','Wohnhochhaus in Wien-Kagran: An der Wagramer Straße 65 sind 300 Wohnungen, zwei Drittel gefördert, und ein 85-m-Turm geplant. Alle Eckdaten hier lesen.','Wohnhochhaus Wien-Kagran','["Wohnhochhaus Wien-Kagran","Wagramer Straße 65","Kagran Wohnungen","geförderte Wohnungen Wien","Bauträgerwettbewerb wohnfonds_wien","Nachverdichtung Wien Donaustadt","Schule für Baugewerbe Seestadt","Baurecht Stadt Wien"]','Wohnhochhaus in Wien-Kagran: Baustelle mit Kran und Bestandsgebäude an einer Wiener Straße im Winter','Wide street-level view of a modern Viennese urban district on a grey winter morning, a slim residential high-rise construction site with tower crane next to an older two-storey brick building, tram tracks and bare trees in the foreground, Danube city outskirts, no people in focus, no text, no logos, no readable signs','[{"q":"Wo entsteht das Wohnhochhaus in Wien-Kagran?","a":"An der Wagramer Straße 65 im 22. Bezirk, auf dem rund 8.500 Quadratmeter großen Grundstück der Schule für Baugewerbe, die in die Seestadt Aspern übersiedelt."},{"q":"Wie viele Wohnungen sind geplant?","a":"Rund 300 Wohnungen, etwa zwei Drittel davon gefördert. Dazu kommen ein Kindergarten und mögliche soziale, Gesundheits- und Bildungseinrichtungen."},{"q":"Wer baut das Projekt?","a":"Das ist noch offen. Seit 17. Dezember 2026 läuft ein zweistufiger Bauträgerwettbewerb des wohnfonds_wien. Das Grundstück wird im Baurecht vergeben und bleibt im Eigentum der Stadt."}]',0) ON CONFLICT(slug) DO UPDATE SET title=excluded.title, teaser=excluded.teaser, body=excluded.body, category=excluded.category, topic=excluded.topic, region=excluded.region, kind=excluded.kind, author=excluded.author, source_name=excluded.source_name, source_url=excluded.source_url, status=excluded.status, published_at=excluded.published_at, updated_at=excluded.updated_at, meta_title=excluded.meta_title, meta_description=excluded.meta_description, focus_keyword=excluded.focus_keyword, keywords=excluded.keywords, image_alt=excluded.image_alt, image_prompt=excluded.image_prompt, faq=excluded.faq, service=excluded.service, image=COALESCE(excluded.image, articles.image);
