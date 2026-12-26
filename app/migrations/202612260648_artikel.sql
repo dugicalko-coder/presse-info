@@ -1,0 +1,33 @@
+-- Redaktionsbeiträge (generiert aus content-JSON)
+INSERT INTO articles (slug,title,teaser,body,category,topic,region,kind,author,image,source_name,source_url,status,published_at,updated_at,meta_title,meta_description,focus_keyword,keywords,image_alt,image_prompt,faq,service) VALUES ('foerderungen-bund-2025-minus-zwei-milliarden-foerderungsbericht','Förderungen des Bundes: 2025 um 2,1 Milliarden gesunken','Der Bund hat 2025 rund 10,5 Milliarden Euro an direkten Förderungen ausbezahlt – 2,1 Milliarden weniger als im Jahr davor. Bis 2029 sollen weitere knapp zwei Milliarden eingespart werden.','Die Förderungen des Bundes sind im Jahr 2025 deutlich zurückgegangen. Wie das Finanzministerium kurz vor Weihnachten mitteilte, sanken die direkten Förderungen von 12,6 Milliarden Euro im Jahr 2024 auf 10,5 Milliarden Euro. Das entspricht einem Rückgang um 2,1 Milliarden Euro oder 16,5 Prozent.
+
+Am Gesamthaushalt gemessen schrumpft das Gewicht der Zuschüsse damit spürbar: Der Anteil der direkten Förderungen an allen Auszahlungen des Bundes fiel von 10,4 auf 8,7 Prozent. Als Hauptgrund nennt das Ministerium die Sparmaßnahmen, die im Doppelbudget für 2025 und 2026 festgelegt wurden.
+
+## Förderungen des Bundes: Wohin das meiste Geld fließt
+
+Auch nach der Kürzung bleibt die Verteilung auf wenige große Bereiche konzentriert. Laut Finanzministerium entfielen 2025 die höchsten Summen auf:
+
+- Land- und Forstwirtschaft, Regionen und Wasserwirtschaft: 2,2 Milliarden Euro
+- Umwelt, Klima und Kreislaufwirtschaft: 1,6 Milliarden Euro
+- aktive Arbeitsmarktpolitik: 1,3 Milliarden Euro
+- Wissenschaft und Forschung: knapp 1 Milliarde Euro
+
+Die Zahlen stammen aus dem jährlichen Förderungsbericht, den das Ministerium auf seiner Website veröffentlicht.
+
+## Weitere Einsparungen bis 2029 geplant
+
+Die Regierung spricht von einer Trendwende: Seit 2025 würden Programme schrittweise zurückgefahren, Doppelförderungen beseitigt und einzelne Schienen ganz gestrichen. Für die Jahre 2026 bis 2029 ist ein zusätzliches Einsparvolumen von 1,95 Milliarden Euro vorgesehen. Klimaschädliche Subventionen sollen ab 2028 schrittweise abgebaut werden.
+
+Als Beispiel für sogenannte Mitnahmeeffekte führt das Ministerium den Heizungstausch an. Der Rechnungshof hatte festgestellt, dass mehr als die Hälfte der geförderten Wärmepumpen ohnehin eingebaut worden wäre, weil die alte Heizung ihr Lebensende erreicht hatte. Wer selbst einen Umstieg plant, sollte die aktuellen Bedingungen daher genau prüfen – ähnlich wie bei der [PV-Förderung 2027](/artikel/pv-foerderung-2027-umfrage-garantie-vor-foerderhoehe-verordnung), bei der Planbarkeit für viele wichtiger ist als die Höhe.
+
+## Förder-Taskforce: Regeln für künftige Programme
+
+Eine eigens eingesetzte Förder-Taskforce hat Leitlinien für die Zukunft ausgearbeitet. Neue Förderungen sollen demnach effizient sein, regelmäßig evaluiert und zeitlich befristet werden. Dazu kommen mehr Transparenz und eine klarere Ausrichtung auf bestimmte Zielgruppen. Grundsätzlich soll jene Gebietskörperschaft eine Maßnahme abwickeln, die dafür zuständig ist – also Bund, Land oder Gemeinde, aber nicht mehrere parallel.
+
+Finanzminister Markus Marterbauer betonte, öffentliches Geld müsse effizient, transparent und zielgerichtet eingesetzt werden. Finanzstaatssekretärin Barbara Eibinger-Miedl will statt laufend neuer Zuschüsse lieber die Rahmenbedingungen für Betriebe verbessern.
+
+## Schellhorn will mehr Ehrgeiz
+
+Staatssekretär Sepp Schellhorn begrüßte die Kürzung, hält aber mehr für möglich. Er verwies darauf, dass 2024 rund acht Millionen Prüfungen nötig gewesen seien, um Doppelförderungen zu verhindern. Schellhorn fordert deshalb eine Beweislastumkehr im Förderwesen, um Mehrfachförderungen künftig leichter auszuschließen.
+
+Die Debatte fällt in eine Phase, in der sich die Konjunktur langsam erholt. Wirtschaftsforscher erwarten für 2027 wieder etwas mehr Wachstum, wie die [Konjunkturprognose 2027](/artikel/konjunkturprognose-2027-oesterreich-wifo-ihs-wachstum-inflation) von WIFO und IHS zeigt. Der Spielraum im Budget bleibt dennoch eng – und die Förderungen des Bundes dürften auch in den kommenden Jahren ein zentraler Hebel der Konsolidierung bleiben.','wirtschaft','Finanzen',NULL,'news','Presseinfo Redaktion','/assets/img/artikel/foerderungen-bund-2025-minus-zwei-milliarden-foerderungsbericht.webp','Bundesministerium für Finanzen (APA-OTS)','https://www.ots.at/presseaussendung/OTS_20261223_OTS0033/marterbauer-eibinger-miedl-schellhorn-direkte-foerderungen-2025-um-zwei-milliarden-euro-gesenkt','published','2026-12-26T06:50:00.000Z','2026-12-26T06:50:00.000Z','Förderungen des Bundes 2025: minus 2,1 Mrd.','Förderungen des Bundes sind 2025 um 16,5 Prozent auf 10,5 Mrd. Euro gefallen. Welche Bereiche am meisten bekommen und was bis 2029 geplant ist.','Förderungen des Bundes','["Förderungen des Bundes","Förderungsbericht 2025","direkte Förderungen Österreich","Förderungen gekürzt","Budgetkonsolidierung Österreich","Förder-Taskforce","Doppelförderungen","klimaschädliche Subventionen","Marterbauer Förderungen"]','Förderungen des Bundes: Euro-Münzen und Scheine auf einem Schreibtisch im Amt','Stack of Austrian euro coins and banknotes on an old wooden desk beside a closed grey binder and reading glasses, soft winter daylight from a tall window of a Viennese government office, shallow depth of field, no text, no logos, no readable signs, no people','[{"q":"Wie hoch waren die Förderungen des Bundes 2025?","a":"Die direkten Förderungen lagen 2025 bei 10,5 Milliarden Euro, nach 12,6 Milliarden Euro im Jahr 2024 – ein Minus von 16,5 Prozent."},{"q":"Welche Bereiche bekommen die meisten Förderungen?","a":"Land- und Forstwirtschaft, Regionen und Wasserwirtschaft (2,2 Mrd. Euro), Umwelt und Klima (1,6 Mrd.), aktive Arbeitsmarktpolitik (1,3 Mrd.) sowie Wissenschaft und Forschung (knapp 1 Mrd.)."},{"q":"Wird weiter gekürzt?","a":"Ja. Für 2026 bis 2029 sind weitere Einsparungen von 1,95 Milliarden Euro geplant, klimaschädliche Subventionen sollen ab 2028 schrittweise sinken."}]',0) ON CONFLICT(slug) DO UPDATE SET title=excluded.title, teaser=excluded.teaser, body=excluded.body, category=excluded.category, topic=excluded.topic, region=excluded.region, kind=excluded.kind, author=excluded.author, source_name=excluded.source_name, source_url=excluded.source_url, status=excluded.status, published_at=excluded.published_at, updated_at=excluded.updated_at, meta_title=excluded.meta_title, meta_description=excluded.meta_description, focus_keyword=excluded.focus_keyword, keywords=excluded.keywords, image_alt=excluded.image_alt, image_prompt=excluded.image_prompt, faq=excluded.faq, service=excluded.service, image=COALESCE(excluded.image, articles.image);
