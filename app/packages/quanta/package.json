@@ -13,6 +13,7 @@
     "src"
   ],
   "scripts": {
+    "build": "vite build",
     "tokens:read": "tsx scripts/tokens-read/read.ts",
     "tokens:emit": "tsx scripts/tokens-emit/emit.ts",
     "test": "vitest run",
