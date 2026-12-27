@@ -1,0 +1,32 @@
+-- Redaktionsbeiträge (generiert aus content-JSON)
+INSERT INTO articles (slug,title,teaser,body,category,topic,region,kind,author,image,source_name,source_url,status,published_at,updated_at,meta_title,meta_description,focus_keyword,keywords,image_alt,image_prompt,faq,service) VALUES ('skipass-betrug-fake-shop-pistenlotse-warnung-skigebiete','Skipass-Betrug: Skigebiete warnen vor Fake-Shop im Netz','Mitten in den Weihnachtsferien warnen mehrere Skigebiete vor einem betrügerischen Online-Shop für Liftkarten. Die Watchlist Internet hat die Seite als Fake-Shop gelistet.','Ein Fall von **Skipass-Betrug** beschäftigt in den Weihnachtsferien mehrere österreichische Skigebiete: Über die Webseite pistenlotse.eu werden Liftkarten für bekannte Skiregionen angeboten, die nach Angaben der Bergbahnen gefälscht oder ungültig sind. Die Watchlist Internet, eine unabhängige Informationsplattform zu Online-Betrug, hat den Shop am 23. Dezember geprüft und in ihre Liste betrügerischer Online-Shops aufgenommen.
+
+## Welche Skigebiete vor dem Fake-Shop warnen
+
+Die Gerlitzen Bergbahnen in Kärnten haben auf ihrer Webseite eine eigene Warnung veröffentlicht. Darin halten sie fest, dass die Seite in keinerlei Verbindung zum Skigebiet steht. Auch das Kitzsteinhorn in Kaprun (Salzburg) bezeichnet pistenlotse.eu ausdrücklich als betrügerischen Webshop. Laut Medienberichten haben sich inzwischen weitere Skigebiete in Salzburg und Tirol von dem Angebot distanziert, darunter Regionen im Pinzgau und im Zillertal.
+
+Der Shop tritt als Ticketvermittler auf und lockt mit vermeintlich günstigen Skipässen. Gerade in der Hochsaison, wenn Tageskarten in großen Skigebieten deutlich teurer sind als noch vor wenigen Jahren, wirken Rabatte für viele Wintersportler verlockend.
+
+## So funktioniert der Skipass-Betrug
+
+Nach Einschätzung der Watchlist Internet bietet der Shop keine echten Schnäppchen. Wer bezahlt, erhält entweder gar nichts oder etwas völlig anderes als bestellt. Im Fall von Liftkarten bedeutet das: Am Drehkreuz bleibt die Schranke zu, und das Geld ist in vielen Fällen weg. Zur Zahl der Betroffenen und zur Schadenshöhe gibt es bisher keine Angaben.
+
+Typische Warnsignale bei Fake-Shops sind auffallend niedrige Preise, fehlende oder unvollständige Firmenangaben im Impressum und Zahlung nur per Vorauskasse. Vor einem Kauf lässt sich eine unbekannte Webadresse mit dem Fake-Shop-Detector auf fakeshop.at überprüfen.
+
+## Was Betroffene jetzt tun sollten
+
+Wer bereits bei pistenlotse.eu bestellt hat, sollte rasch handeln. Die Bergbahnen und die Watchlist Internet empfehlen:
+
+1. Sofort die Bank oder das Kreditkartenunternehmen kontaktieren und fragen, ob die Zahlung rückgängig gemacht werden kann.
+2. Bei Zahlung mit PayPal einen Antrag auf Käuferschutz stellen.
+3. Bestellbestätigungen, E-Mails und Zahlungsbelege aufbewahren.
+4. Bei der nächsten Polizeiinspektion kostenlos Anzeige erstatten, mit allen Belegen und einem Lichtbildausweis.
+5. Wurde für das Kundenkonto ein Passwort verwendet, das auch bei anderen Diensten im Einsatz ist, dieses dort sofort ändern.
+
+Die Chancen auf eine Rückbuchung sind laut Watchlist Internet allerdings gering. Umso wichtiger ist es, schon vor dem Kauf vorsichtig zu sein.
+
+## Skipass sicher kaufen: offizielle Wege
+
+Die Skigebiete raten, Liftkarten ausschließlich über den offiziellen Webshop der jeweiligen Bergbahn, an den Kassen vor Ort oder bei ausdrücklich autorisierten Vertriebspartnern zu kaufen. Die Adresse des offiziellen Ticketshops findet sich auf der Webseite des Skigebiets. Wer unsicher ist, kann direkt bei der Bergbahn nachfragen, ob ein Anbieter berechtigt ist, ihre Karten zu verkaufen.
+
+Wer in den kommenden Tagen in die Berge fährt, sollte neben dem Ticketkauf auch die aktuelle Lage im Blick behalten: Hinweise zu [Lawinengefahr und Straßensperren in Tirol](/artikel/lawinengefahr-tirol-skiurlaub-stufe-4-strassensperren-weihnachten-2026) sowie zu [Staus im Reiseverkehr](/artikel/stau-weihnachten-2026-oesterreich-prognose-strecken-grenzen) helfen bei der Planung.','chronik','Österreich',NULL,'news','Presseinfo Redaktion','/assets/img/artikel/skipass-betrug-fake-shop-pistenlotse-warnung-skigebiete.webp','Watchlist Internet','https://www.watchlist-internet.at/liste-betruegerischer-shops/shop/pistenlotseeu/','published','2026-12-27T16:50:00.000Z','2026-12-27T16:50:00.000Z','Skipass-Betrug: Warnung vor Fake-Shop','Skipass-Betrug: Skigebiete wie Gerlitzen und Kitzsteinhorn warnen vor dem Fake-Shop pistenlotse.eu. So erkennen Sie die Masche und das hilft Betroffenen.','Skipass-Betrug','["Skipass-Betrug","Fake-Shop Skipass","pistenlotse.eu","Skiticket Betrug Österreich","Watchlist Internet Fake-Shop","Gerlitzen Warnung Skitickets","Kitzsteinhorn Fake-Shop","Skipass online kaufen sicher","Fake-Shop was tun"]','Skipass-Betrug: Skifahrer mit Liftkarte vor geschlossenem Drehkreuz in einem österreichischen Skigebiet','Photorealistic winter scene at an Austrian ski resort valley station: a skier''s gloved hand holding a blank plastic ski pass card in front of a closed turnstile gate, snowy alpine peaks and gondola cables in soft background, late afternoon light, shallow depth of field, no text, no logos, no readable signs, no identifiable people','[{"q":"Ist pistenlotse.eu ein offizieller Skipass-Händler?","a":"Nein. Die Watchlist Internet listet die Seite als betrügerischen Online-Shop, Skigebiete wie Gerlitzen und Kitzsteinhorn distanzieren sich ausdrücklich davon."},{"q":"Was tun, wenn ich dort bereits einen Skipass gekauft habe?","a":"Sofort Bank oder Kartenanbieter kontaktieren, bei PayPal den Käuferschutz beantragen, Belege aufbewahren und bei der Polizei Anzeige erstatten."},{"q":"Wo kaufe ich Skipässe sicher?","a":"Im offiziellen Webshop der jeweiligen Bergbahn, an den Kassen vor Ort oder bei autorisierten Vertriebspartnern des Skigebiets."}]',0) ON CONFLICT(slug) DO UPDATE SET title=excluded.title, teaser=excluded.teaser, body=excluded.body, category=excluded.category, topic=excluded.topic, region=excluded.region, kind=excluded.kind, author=excluded.author, source_name=excluded.source_name, source_url=excluded.source_url, status=excluded.status, published_at=excluded.published_at, updated_at=excluded.updated_at, meta_title=excluded.meta_title, meta_description=excluded.meta_description, focus_keyword=excluded.focus_keyword, keywords=excluded.keywords, image_alt=excluded.image_alt, image_prompt=excluded.image_prompt, faq=excluded.faq, service=excluded.service, image=COALESCE(excluded.image, articles.image);
