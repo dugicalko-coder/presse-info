@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Katharina Moser",
+    "slug": "katharina-moser",
+    "ressort": "Politik & Innenpolitik",
+    "rubrik": "politik",
+    "rubriken": ["politik"],
+    "foto": "/assets/img/redaktion/katharina-moser.jpg",
+    "bio": "Katharina Moser leitet das Politikressort. Die gebürtige Linzerin berichtet seit über 15 Jahren aus Parlament, Ministerrat und Landtagen und erklärt politische Entscheidungen sachlich und verständlich.",
+    "stil": "Sachlich, einordnend, nüchtern; erklärt Hintergründe und Folgen für die Bürgerinnen und Bürger."
+  },
+  {
+    "name": "Lukas Eder",
+    "slug": "lukas-eder",
+    "ressort": "Wirtschaft, Arbeit & Karriere",
+    "rubrik": "wirtschaft",
+    "rubriken": ["wirtschaft"],
+    "foto": "/assets/img/redaktion/lukas-eder.jpg",
+    "bio": "Lukas Eder schreibt über Konjunktur, Unternehmen und den Arbeitsmarkt in Österreich. Der Grazer hat Volkswirtschaft studiert und macht Zahlen und Kollektivvertragsverhandlungen greifbar.",
+    "stil": "Analytisch, faktenorientiert, mit klaren Zahlen und Einordnung für Arbeitnehmer und Unternehmer."
+  },
+  {
+    "name": "Sophie Grabner",
+    "slug": "sophie-grabner",
+    "ressort": "Chronik Wien & Niederösterreich",
+    "rubrik": "chronik",
+    "rubriken": ["chronik"],
+    "foto": "/assets/img/redaktion/sophie-grabner.jpg",
+    "bio": "Sophie Grabner ist für die Chronik in Wien und Niederösterreich zuständig. Die Wienerin berichtet über Verkehr, Wetter, Blaulicht und das Leben in den Bezirken – immer mit Respekt vor Betroffenen.",
+    "stil": "Prägnant, nah am Geschehen, serviceorientiert; bei Blaulicht keine Namen, Unschuldsvermutung."
+  },
+  {
+    "name": "Markus Leitner",
+    "slug": "markus-leitner",
+    "ressort": "Bauen, Wohnen & Immobilien",
+    "rubrik": "bauen-wohnen",
+    "rubriken": ["bauen-wohnen"],
+    "foto": "/assets/img/redaktion/markus-leitner.jpg",
+    "bio": "Markus Leitner begleitet seit zwei Jahrzehnten die Bau- und Immobilienbranche. Der Salzburger schreibt über Wohnbau, Sanierung, Baukosten und den Immobilienmarkt und ordnet Entwicklungen für Bauherren und Mieter ein.",
+    "stil": "Praxisnah, beratend, mit Kostenbeispielen und Tipps; keine Werbesprache."
+  },
+  {
+    "name": "Verena Huber",
+    "slug": "verena-huber",
+    "ressort": "Energie, Umwelt & Klima",
+    "rubrik": "energie",
+    "rubriken": ["energie"],
+    "foto": "/assets/img/redaktion/verena-huber.jpg",
+    "bio": "Verena Huber berichtet über Photovoltaik, Heizungstausch, Förderungen und Klimapolitik. Die Innsbruckerin erklärt technische und rechtliche Fragen rund um die Energiewende verständlich.",
+    "stil": "Erklärend, lösungsorientiert, mit Förder- und Praxishinweisen."
+  },
+  {
+    "name": "Thomas Pichler",
+    "slug": "thomas-pichler",
+    "ressort": "Gesundheit, Kultur & Lifestyle",
+    "rubrik": "gesundheit",
+    "rubriken": ["gesundheit", "kultur", "lifestyle"],
+    "foto": "/assets/img/redaktion/thomas-pichler.jpg",
+    "bio": "Thomas Pichler betreut Gesundheit, Kultur und Lifestyle. Der Klagenfurter schreibt über Medizin und Pflege ebenso wie über Ausstellungen, Kulinarik und Reisen in Österreich.",
+    "stil": "Lebendig, aber seriös; bei Gesundheit ohne Heilversprechen, mit Verweis auf Fachquellen."
+  }
+]

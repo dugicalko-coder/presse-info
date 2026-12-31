@@ -4,6 +4,7 @@ import { ArticleInput } from "@/lib/article-input";
 import { saveForReview } from "@/lib/articles.server";
 import { userFromToken } from "@/lib/auth.server";
 import { db } from "@/lib/db.server";
+import { REDAKTEURE, resolveAuthor } from "@/lib/redaktion";
 import { CATEGORIES, REGIONS } from "@/lib/site";
 
 const json = (data: unknown, status = 200) =>
@@ -29,6 +30,8 @@ export const Route = createFileRoute("/api/v1/beitraege")({
           bot: u.name,
           rubriken: CATEGORIES.map((c) => ({ slug: c.slug, themen: c.topics })),
           bundeslaender: REGIONS.map((r) => r.slug),
+          redakteure: REDAKTEURE.map((r) => ({ name: r.name, slug: r.slug, ressort: r.ressort, rubriken: r.rubriken, stil: r.stil })),
+          autor_hinweis: "Feld author optional: Name oder Slug eines Redakteurs. Fehlt es oder ist es leer, wird der Autor nach der Rubrik zugeordnet. Ein anderer Name (z. B. „Presseinfo Redaktion“ oder ein Aussender) bleibt erhalten.",
           einreichungen: res.results ?? [],
         });
       },
@@ -45,8 +48,9 @@ export const Route = createFileRoute("/api/v1/beitraege")({
         if (!parsed.success) return json({ error: "Validierung fehlgeschlagen", details: parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`) }, 422);
         const recent = await db()!.prepare("SELECT COUNT(*) AS n FROM articles WHERE submitted_by = ? AND updated_at > ?").bind(u.id, new Date(Date.now() - 24 * 3600 * 1000).toISOString()).first<{ n: number }>();
         if ((recent?.n ?? 0) >= 20) return json({ error: "Tageslimit von 20 Einreichungen erreicht." }, 429);
-        const r = await saveForReview(u.id, u.name, parsed.data);
-        return json({ ok: true, id: r.id, slug: r.slug, status: "review", hinweis: "Wartet auf Freigabe durch den Admin." }, 201);
+        const author = resolveAuthor(parsed.data.author, parsed.data.category);
+        const r = await saveForReview(u.id, author, parsed.data);
+        return json({ ok: true, id: r.id, slug: r.slug, author, status: "review", hinweis: "Wartet auf Freigabe durch den Admin." }, 201);
       },
     },
   },

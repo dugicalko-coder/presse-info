@@ -3,6 +3,7 @@ import { z } from "zod";
 
 import { currentUser, requireUser } from "../auth.server";
 import { db } from "../db.server";
+import { canonicalAuthor } from "../redaktion";
 import type { Article, Lead, Submission } from "../types";
 
 async function requireAdmin() {
@@ -55,7 +56,8 @@ export const adminSave = createServerFn({ method: "POST" })
     const d = db();
     if (!d) return { ok: false, message: "Keine Datenbank" };
     const now = new Date().toISOString();
-    const v = [data.slug, data.title, data.teaser, data.body, data.category, data.topic, data.region, data.kind, data.sender, data.sender_url, data.author, data.image, data.source_name, data.source_url, data.status];
+    const author = canonicalAuthor(data.author);
+    const v = [data.slug, data.title, data.teaser, data.body, data.category, data.topic, data.region, data.kind, data.sender, data.sender_url, author, data.image, data.source_name, data.source_url, data.status];
     if (data.id) {
       await d.prepare("UPDATE articles SET slug=?, title=?, teaser=?, body=?, category=?, topic=?, region=?, kind=?, sender=?, sender_url=?, author=?, image=?, source_name=?, source_url=?, status=?, updated_at=? WHERE id=?").bind(...v, now, data.id).run();
       return { ok: true, message: "Artikel aktualisiert." };

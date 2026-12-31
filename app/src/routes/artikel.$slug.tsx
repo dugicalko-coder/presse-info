@@ -1,7 +1,9 @@
 import { Link, createFileRoute, notFound } from "@tanstack/react-router";
 
+import { AuthorBox, AuthorByline } from "@/components/redaktion/redakteur";
 import { ArticleBodyWithBox, ArticleCardSmall, JsonLd, KindMark, Meta, NewsletterForm, PartnerLeadBox, Visual } from "@/components/site/site";
 import { getArticle } from "@/lib/api/content.functions";
+import { redakteurByAuthor } from "@/lib/redaktion";
 import { SITE, SITE_URL, abs, categoryBySlug, fmtDate, imageFor, pageHead, partnerFor, regionBySlug, shareImageFor, topicSlug } from "@/lib/site";
 
 type Faq = { q: string; a: string };
@@ -61,6 +63,7 @@ function ArticlePage() {
   const isPress = a.kind === "presse";
   const faq = parseFaq(a.faq);
   const partner = isPress ? null : partnerFor(a);
+  const editor = redakteurByAuthor(a.author);
   const img = imageFor(a);
   return (
     <article>
@@ -74,7 +77,11 @@ function ArticlePage() {
           datePublished: a.published_at,
           dateModified: modifiedAt(a),
           keywords: keywordList(a).length ? keywordList(a).join(", ") : undefined,
-          author: isPress && a.sender ? { "@type": "Organization", name: a.sender, url: a.sender_url ?? undefined } : { "@type": "Organization", name: a.author, url: `${SITE_URL}/redaktion` },
+          author: isPress && a.sender
+            ? { "@type": "Organization", name: a.sender, url: a.sender_url ?? undefined }
+            : editor
+              ? { "@type": "Person", name: editor.name, jobTitle: editor.ressort, description: editor.bio, image: abs(editor.foto), url: `${SITE_URL}/redaktion#${editor.slug}` }
+              : { "@type": "Organization", name: a.author, url: `${SITE_URL}/redaktion` },
           publisher: { "@type": "NewsMediaOrganization", name: SITE.name, logo: { "@type": "ImageObject", url: `${SITE_URL}/icon-512.png` } },
           mainEntityOfPage: abs(`/artikel/${a.slug}`),
           articleSection: cat?.label,
@@ -103,7 +110,7 @@ function ArticlePage() {
         <h1 className="mt-3 font-pi-serif text-4xl font-semibold leading-[1.08] tracking-tight md:text-[3.3rem]">{a.title}</h1>
         <p className="mt-5 font-pi-serif text-xl leading-relaxed text-pi-muted">{a.teaser}</p>
         <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 border-y border-pi-line py-3 text-sm">
-          <span className="font-medium">{isPress && a.sender ? `Aussender: ${a.sender}` : `Von ${a.author}`}</span>
+          {editor && !isPress ? <AuthorByline editor={editor} /> : <span className="font-medium">{isPress && a.sender ? `Aussender: ${a.sender}` : `Von ${a.author}`}</span>}
           <Meta a={a} />
           {new Date(a.updated_at).getTime() - new Date(a.published_at).getTime() > 60_000 ? <span className="font-pi-mono text-[11px] text-pi-faint">aktualisiert {fmtDate(a.updated_at)}</span> : null}
         </div>
@@ -154,6 +161,7 @@ function ArticlePage() {
             Hinweis: Dieser Beitrag wurde KI-unterstützt erstellt und von der Redaktion geprüft. <Link to="/kennzeichnung" className="underline underline-offset-4">Mehr zur Kennzeichnung</Link>
           </p>
         ) : null}
+        {editor ? <AuthorBox editor={editor} /> : null}
 
         <div className="mt-14 bg-pi-ink p-6 text-white md:p-8">
           <p className="font-pi-serif text-2xl font-semibold">Der Presseinfo-Brief</p>

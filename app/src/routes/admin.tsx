@@ -6,6 +6,7 @@ import { Link } from "@tanstack/react-router";
 import { adminDelete, adminOverview, adminSave, adminStatus, adminSubmissionStatus, adminLeadStatus } from "@/lib/api/admin.functions";
 import { adminBotToken, adminReview, adminReviewQueue, adminUpdateUser, adminUsers, logout } from "@/lib/api/auth.functions";
 import { ArticleBody } from "@/components/site/site";
+import { GENERIC_AUTHOR, REDAKTEURE, redakteurByAuthor, redakteurForCategory } from "@/lib/redaktion";
 import { CATEGORIES, REGIONS, categoryBySlug, fmtDate, fmtTime } from "@/lib/site";
 import type { Article, Lead, Submission } from "@/lib/types";
 
@@ -20,9 +21,11 @@ type Draft = {
   kind: "news" | "ratgeber" | "presse"; sender: string | null; sender_url: string | null; author: string; image: string | null;
   source_name: string | null; source_url: string | null; status: "published" | "draft";
 };
-const EMPTY: Draft = { slug: "", title: "", teaser: "", body: "", category: "wirtschaft", topic: null, region: null, kind: "news", sender: null, sender_url: null, author: "Presseinfo Redaktion", image: null, source_name: null, source_url: null, status: "published" };
+const authorForCategory = (category: string) => redakteurForCategory(category)?.name ?? GENERIC_AUTHOR;
+const EMPTY: Draft = { slug: "", title: "", teaser: "", body: "", category: "wirtschaft", topic: null, region: null, kind: "news", sender: null, sender_url: null, author: authorForCategory("wirtschaft"), image: null, source_name: null, source_url: null, status: "published" };
 const slugify = (s: string) => s.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 100);
-const toDraft = (a: Article): Draft => ({ id: a.id, slug: a.slug, title: a.title, teaser: a.teaser, body: a.body, category: a.category, topic: a.topic, region: a.region, kind: (["news", "ratgeber", "presse"].includes(a.kind) ? a.kind : "news") as Draft["kind"], sender: a.sender, sender_url: a.sender_url, author: a.author, image: a.image, source_name: a.source_name, source_url: a.source_url, status: a.status === "draft" ? "draft" : "published" });
+const toDraft = (a: Article): Draft => ({ id: a.id, slug: a.slug, title: a.title, teaser: a.teaser, body: a.body, category: a.category, topic: a.topic, region: a.region, kind: (["news", "ratgeber", "presse"].includes(a.kind) ? a.kind : "news") as Draft["kind"], sender: a.sender, sender_url: a.sender_url, author: redakteurByAuthor(a.author)?.name ?? a.author, image: a.image, source_name: a.source_name, source_url: a.source_url, status: a.status === "draft" ? "draft" : "published" });
+const deskAuthor = (author: string) => author === GENERIC_AUTHOR || !!redakteurByAuthor(author);
 
 function AdminPage() {
   const status = Route.useLoaderData();
@@ -171,7 +174,10 @@ function Editor({ onLogout }: { onLogout: () => void }) {
                 </select>
               </label>
               <label className="text-sm">Rubrik
-                <select className="pi-field" value={draft.category} onChange={(e) => { set("category", e.target.value); set("topic", null); }}>
+                <select className="pi-field" value={draft.category} onChange={(e) => {
+                  const category = e.target.value;
+                  setDraft((d) => ({ ...d, category, topic: null, author: deskAuthor(d.author) ? authorForCategory(category) : d.author }));
+                }}>
                   {CATEGORIES.map((c) => <option key={c.slug} value={c.slug}>{c.label}</option>)}
                 </select>
               </label>
@@ -192,7 +198,7 @@ function Editor({ onLogout }: { onLogout: () => void }) {
                   <option value="published">Veröffentlicht</option><option value="draft">Entwurf</option>
                 </select>
               </label>
-              <label className="text-sm">Autor<input className="pi-field" value={draft.author} onChange={(e) => set("author", e.target.value)} /></label>
+              <AuthorField author={draft.author} onChange={(author) => set("author", author)} />
             </div>
             {draft.kind === "presse" ? (
               <div className="grid gap-4 sm:grid-cols-2">
@@ -216,6 +222,27 @@ function Editor({ onLogout }: { onLogout: () => void }) {
   );
 }
 
+function AuthorField({ author, onChange }: { author: string; onChange: (author: string) => void }) {
+  const editor = redakteurByAuthor(author);
+  const preset = editor ? editor.name : author === GENERIC_AUTHOR ? GENERIC_AUTHOR : "__custom";
+  return (
+    <div className="sm:col-span-3">
+      <div className="flex items-start gap-3">
+        {editor ? <img src={editor.foto} alt="" width={96} height={96} className="mt-5 h-12 w-12 shrink-0 rounded-full object-cover" /> : null}
+        <label className="min-w-0 flex-1 text-sm">Autor
+          <select className="pi-field" value={preset} onChange={(e) => onChange(e.target.value === "__custom" ? (preset === "__custom" ? author : "") : e.target.value)}>
+            {REDAKTEURE.map((r) => <option key={r.slug} value={r.name}>{r.name} · {r.ressort}</option>)}
+            <option value={GENERIC_AUTHOR}>{GENERIC_AUTHOR}</option>
+            <option value="__custom">Anderer Name …</option>
+          </select>
+        </label>
+      </div>
+      {preset === "__custom" ? <input className="pi-field mt-2" value={author} onChange={(e) => onChange(e.target.value)} placeholder="Name, z. B. Aussender" aria-label="Anderer Autorenname" /> : null}
+      <p className="mt-1 text-xs text-pi-faint">{editor ? editor.ressort : "Eigene Namen bleiben beim Rubrikwechsel. Redakteure und „Presseinfo Redaktion“ werden der Rubrik angepasst."}</p>
+    </div>
+  );
+}
+
 type ReviewItem = Awaited<ReturnType<typeof adminReviewQueue>>[number];
 
 function ReviewTab({ onChange }: { onChange: () => void }) {
@@ -231,7 +258,7 @@ function ReviewTab({ onChange }: { onChange: () => void }) {
         <div key={a.id} className="border border-pi-line bg-pi-card p-5">
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div className="min-w-0">
-              <p className="font-pi-mono text-[11px] uppercase tracking-wider text-pi-faint">{a.submitter ?? a.author} · {a.submitter_role === "bot" ? "Bot" : "Redakteur"} · {a.category}{a.topic ? ` / ${a.topic}` : ""} · {fmtDate(a.updated_at)} {fmtTime(a.updated_at)}</p>
+              <p className="font-pi-mono text-[11px] uppercase tracking-wider text-pi-faint">{a.submitter ?? a.author}{a.submitter && a.author && a.submitter !== a.author ? ` · Autor: ${a.author}` : ""} · {a.submitter_role === "bot" ? "Bot" : "Redakteur"} · {a.category}{a.topic ? ` / ${a.topic}` : ""} · {fmtDate(a.updated_at)} {fmtTime(a.updated_at)}</p>
               <p className="mt-1 font-pi-serif text-xl font-semibold leading-snug">{a.title}</p>
               <p className="mt-1 text-sm text-pi-muted">{a.teaser}</p>
             </div>
